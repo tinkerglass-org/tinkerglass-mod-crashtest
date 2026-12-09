@@ -1,10 +1,10 @@
 {
   "schema": 3,
   "platforms": { "zv902": "1.0.1600" },
-  "tinkerglass": ">=0.3.0-0 <0.4.0",
+  "sdk": "^1.0.0",
   "id": "crashtest",
   "name": "Crash test",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "summary": "Crashes or hangs on purpose to test the fallbacks (bench only).",
   "description": "For validating tinkerglass's safety on hardware. Set the mode, restart the mods and check that the goggles return to the stock menu and the app names this mod.",
   "license": "AGPL-3.0-or-later",
